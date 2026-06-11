@@ -1,0 +1,140 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+
+
+
+body {
+  background-color: rgba(133, 187, 212, 0.9);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  border: 5px solid rgb(45,60,63);
+}
+
+main{
+  border-top: 2px solid #333;
+}
+
+header {
+  text-align: center;
+  background-color: #3197AC;
+  padding-top: 8px;
+  padding-bottom: 8px;
+}
+
+
+footer{
+  background-color: rgba(71, 141, 173, 0.9);
+  padding-top: 12px;
+  padding-bottom: 8px;
+  margin-top: 30px;
+}
+
+
+footer h2, h3{
+  text-align: center;
+  margin-bottom: 5px;
+}
+
+
+footer li{
+  display: inline-block;
+  background-color: darkcyan;
+  padding: 8px;
+  border-radius: 8px;
+  margin: 4px;
+}
+
+
+nav{
+  background-color: #1eb3d0;
+  border-top: 2px solid #333;
+}
+
+
+.barra {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  list-style-type: none;
+ 
+}
+
+
+.barra a{
+  display: inline-block;
+  background-color: #395c63;
+  padding: 8px;
+  border-radius: 8px;
+  margin: 4px;
+  color: rgb(199, 199, 199);
+  text-decoration: none;
+  font-weight: bold;
+  transition: transform 0.3s ease;
+ 
+ 
+}
+.barra a:hover{
+  background-color: rgb(199, 199, 199);
+  color: #395c63;
+  transform: scale(1.05);
+ 
+}
+
+
+.barra p{
+  display: inline-block;
+  background-color: black;
+  padding: 8px;
+  border-radius: 8px;
+  margin: 4px;
+  color: lightcoral;
+  text-decoration: none;
+  font-weight: bold
+}
+
+
+section {
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 8px;
+  padding: 8px;
+  margin: 10px auto;
+  margin-bottom: 20px;
+  max-width: 1200px;
+  transition: transform 0.3s ease;
+}
+
+
+section h2{
+  transition: transform 0.3s ease;
+}
+section h2:hover{
+  transform: scale(1.1);
+}
+
+
+section:hover{
+  transform: translate(0, -9px);
+}
+
+
+section h2 {
+  text-align: center;
+  margin-bottom: 8px
+}
+
+
+.linha {
+  color: rgba(107, 107, 107, 0.5);
+}
+
+
+.ex {
+  color: rgba(1,1,1,0);
+  height: 5px;
+}
